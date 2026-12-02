@@ -1,0 +1,21 @@
+# Build artifacts
+/build/
+/assembler
+/assembler.exe
+*.o
+*.d
+
+# Generated assembly output
+*.am
+*.ob
+*.ent
+*.ext
+!tests/expected/*.ob
+!tests/expected/*.ent
+!tests/expected/*.ext
+
+# Local tools
+__pycache__/
+.vscode/
+.idea/
+.DS_Store
