@@ -54,8 +54,6 @@ Pass filenames **without** the `.as` suffix. The assembler reads `<name>.as` and
 make test
 ```
 
-The regression suite assembles the five original valid examples in their original batch order and checks generated object, entry and external files against the original submitted reference artifacts. Three invalid examples must be rejected without generating final output. Temporary directories prevent test artifacts from polluting the repository. GitHub Actions is configured to run the build and regression suite on pushes and pull requests.
-
 ## Repository layout
 
 ```text
