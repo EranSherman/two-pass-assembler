@@ -2,7 +2,7 @@
 
 A modular assembler written in ANSI C for an educational 10-bit instruction set. It translates assembly source into machine code, including macro expansion, symbol resolution, operand validation and external references.
 
-Developed collaboratively for the System Programming Laboratory course at the Open University of Israel. Project grade: 95/100 (reported by the student).
+Developed for the System Programming Laboratory course at the Open University of Israel. Project grade: 95/100.
 
 ## Features
 
@@ -79,6 +79,4 @@ This repository preserves the original academic implementation. It is not a prod
 
 ## Project attribution
 
-Portfolio maintained by Eran Sherman. The original coursework was developed collaboratively; the collaborator’s name is omitted for privacy.
-
-The original C implementation was retained, with personal identification numbers removed. Repository organization, build configuration, documentation and regression tests were added during portfolio preparation. No open-source license is asserted without the contributors' authorization.
+Portfolio maintained by Eran Sherman. 
