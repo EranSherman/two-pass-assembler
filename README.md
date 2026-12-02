@@ -69,14 +69,6 @@ Makefile             Build and test commands
 .github/workflows/   Continuous integration configuration
 ```
 
-## Known limitations
-
-This repository preserves the original academic implementation. It is not a production assembler.
-
-- Object outputs for `correct2`, `correct4` and `correct5` differ between individual and batch invocation. The original second-pass image buffers retain state across files; the regression suite verifies the original batch behavior, not independent correctness of the instruction encoding.
-- The original CLI returns exit status 1 after processing arguments, even when assembly succeeds. Tests therefore inspect diagnostic messages and output files instead of assuming conventional shell exit codes.
-- The sample suite is not exhaustive.
-
 ## Project attribution
 
 Portfolio maintained by Eran Sherman. 
